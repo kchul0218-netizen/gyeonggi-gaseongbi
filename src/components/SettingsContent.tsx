@@ -98,9 +98,9 @@ export default function SettingsContent() {
       </div>
 
       <div className="mt-4">
-        <SettingsGroup>
+       
          
-        </SettingsGroup>
+     
       </div>
 
       <p className="mt-10 pb-6 text-center text-xs text-gray-400 dark:text-gray-500">
