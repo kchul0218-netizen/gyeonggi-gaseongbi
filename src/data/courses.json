@@ -1,0 +1,727 @@
+[
+  {
+    "id": "suwon-hwaseong-budget",
+    "region": "수원",
+    "title": "수원 1만원대 당일치기 코스",
+    "description": "유네스코 세계유산 수원화성을 중심으로, 착한가격 맛집과 무료 산책로를 연결한 초저예산 당일치기 코스입니다.",
+    "budget": 15000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Hwaseong_Fortress_01.jpg/960px-Hwaseong_Fortress_01.jpg",
+    "themeTags": [
+      "착한가격업소",
+      "무료관광"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "수원화성 장안문(북문)",
+        "category": "spot",
+        "cost": 1000,
+        "tip": "성인 입장료 1,000원 · 아침 일찍 방문하면 한적하게 산책하기 좋아요",
+        "lat": 37.2882,
+        "lng": 127.0142
+      },
+      {
+        "step": 2,
+        "name": "행궁동 착한가격 김밥천국",
+        "category": "food",
+        "cost": 5000,
+        "tip": "행정안전부 지정 착한가격업소 · 김밥+라면 세트 5,000원",
+        "lat": 37.285102,
+        "lng": 127.014823
+      },
+      {
+        "step": 3,
+        "name": "화성행궁",
+        "category": "spot",
+        "cost": 1500,
+        "tip": "수원시민 무료 · 외지인 성인 1,500원 · 조선 왕실 생활 공간 체험",
+        "lat": 37.2825,
+        "lng": 127.0143
+      },
+      {
+        "step": 4,
+        "name": "방화수류정 & 용연 산책로",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 화성 성곽과 연못을 따라 걷는 힐링 코스",
+        "lat": 37.2881,
+        "lng": 127.0198
+      },
+      {
+        "step": 5,
+        "name": "수원 행리단길 카페거리",
+        "category": "cafe",
+        "cost": 4500,
+        "tip": "아메리카노 4,500원 · 레트로 골목 분위기 감상",
+        "lat": 37.2838,
+        "lng": 127.0123
+      },
+      {
+        "step": 6,
+        "name": "매교역 근처 분식집",
+        "category": "food",
+        "cost": 3000,
+        "tip": "혼밥 추천 · 떡볶이+튀김 3,000원 · 저녁 간단히 해결",
+        "lat": 37.265512,
+        "lng": 127.015678
+      }
+    ]
+  },
+  {
+    "id": "pyeongtaek-garden-food",
+    "region": "평택",
+    "title": "평택 소풍정원 & 가성비 노포 맛집 투어",
+    "description": "평택 고덕면 진위천 수변공원 소풍정원을 즐긴 뒤, 송탄과 평택역 노포 맛집으로 이어지는 2만 원대 가성비 코스입니다.",
+    "budget": 22000,
+    "duration": "5시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Port_of_Pyeongtaek-Dangjin_%28South_Korea%29_%ED%8F%89%ED%83%9D%EB%8B%B9%EC%A7%84%ED%95%AD.jpg/960px-Port_of_Pyeongtaek-Dangjin_%28South_Korea%29_%ED%8F%89%ED%83%9D%EB%8B%B9%EC%A7%84%ED%95%AD.jpg",
+    "themeTags": [
+      "무료관광",
+      "혼밥추천"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "평택 소풍정원",
+        "category": "spot",
+        "cost": 0,
+        "address": "경기도 평택시 고덕면 궁리 424-25",
+        "mapQuery": "평택 소풍정원",
+        "tip": "고덕면 진위천 수변공원 · 입장료 무료 · 계절마다 다른 꽃과 연못 풍경",
+        "lat": 37.0818,
+        "lng": 127.0292
+      },
+      {
+        "step": 2,
+        "name": "소풍정원 근처 전통찻집",
+        "category": "cafe",
+        "cost": 4000,
+        "address": "경기도 평택시 고덕면 궁리 424-25",
+        "mapQuery": "평택 소풍정원",
+        "tip": "진위천 수변공원 인근 · 전통차 4,000원 · 정원 뷰를 보며 휴식",
+        "lat": 37.083,
+        "lng": 127.0305
+      },
+      {
+        "step": 3,
+        "name": "송탄역 근처 시장 골목",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 시장 구경 · 길거리 간식 체험",
+        "lat": 37.075556,
+        "lng": 127.054722
+      },
+      {
+        "step": 4,
+        "name": "송탄 부대찌개 골목",
+        "category": "food",
+        "cost": 4500,
+        "tip": "행정안전부 지정 착한가격업소 · 1인 부대찌개 4,500원",
+        "lat": 37.0748,
+        "lng": 127.056
+      },
+      {
+        "step": 5,
+        "name": "비전동 로컬 카페",
+        "category": "cafe",
+        "cost": 4500,
+        "tip": "디저트+음료 4,500원 · 평택 로컬 원두 사용",
+        "lat": 36.998056,
+        "lng": 127.112778
+      },
+      {
+        "step": 6,
+        "name": "평택역 노포 순대국",
+        "category": "food",
+        "cost": 9000,
+        "tip": "30년 전통 · 순대국 정식 9,000원 · 혼밥 추천 · 현지인 단골 맛집",
+        "lat": 36.990556,
+        "lng": 127.085833
+      }
+    ]
+  },
+  {
+    "id": "gapyeong-healing-pine",
+    "region": "가평",
+    "title": "가평 힐링 산책 & 착한가격 잣두부 코스",
+    "description": "잣나무 숲길을 걸으며, 가평 대표 착한가격 잣두부 맛집과 카페를 즐기는 3만 원대 힐링 코스입니다.",
+    "budget": 35000,
+    "duration": "6시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Namiseom_1.jpg",
+    "themeTags": [
+      "착한가격업소",
+      "무료관광",
+      "혼밥추천"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "가평 잣나무푸른숲",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 아침 방문 추천 · 피톤치드 가득한 산책로",
+        "lat": 37.7731,
+        "lng": 127.3242
+      },
+      {
+        "step": 2,
+        "name": "청평호 둘레길",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 호수 전망 포인트 · 가볍게 30분 산책",
+        "lat": 37.7111,
+        "lng": 127.4422
+      },
+      {
+        "step": 3,
+        "name": "가평 착한가격 잣두부마을",
+        "category": "food",
+        "cost": 12000,
+        "tip": "행정안전부 지정 착한가격업소 · 잣두부 정식 12,000원 · 혼밥 가능",
+        "lat": 37.752,
+        "lng": 127.492
+      },
+      {
+        "step": 4,
+        "name": "가평 레일바이크 입구 카페",
+        "category": "cafe",
+        "cost": 6500,
+        "tip": "잣 라떼+잣 쿠키 6,500원 · 기차역 감성 인테리어",
+        "lat": 37.8305,
+        "lng": 127.5135
+      },
+      {
+        "step": 5,
+        "name": "쁘띠프랑스 전망대 (외부)",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 구역 · 유럽풍 건물 외관 감상 · 사진 촬영 스팟",
+        "lat": 37.715,
+        "lng": 127.4903
+      },
+      {
+        "step": 6,
+        "name": "가평 시장 착한가격 분식",
+        "category": "food",
+        "cost": 7000,
+        "tip": "행정안전부 지정 착한가격업소 · 손두부+밥 정식 7,000원 · 혼밥 추천",
+        "lat": 37.831111,
+        "lng": 127.510556
+      },
+      {
+        "step": 7,
+        "name": "북한강 카약 체험 (선택)",
+        "category": "spot",
+        "cost": 9500,
+        "tip": "1인 9,500원 · 예산 여유 있을 때 추천 · 코스 총액에 포함",
+        "lat": 37.82,
+        "lng": 127.525
+      }
+    ]
+  },
+  {
+    "id": "yongin-folk-village-budget",
+    "region": "용인",
+    "title": "용인 한국민속촌 & 착한가격 떡갈비 코스",
+    "description": "한국민속촌 근처 전통 거리를 산책하고, 용인 대표 착한가격 떡갈비와 로컬 카페를 즐기는 2만 원대 가성비 코스입니다.",
+    "budget": 28000,
+    "duration": "5시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Korean_Folk_Village.jpg/960px-Korean_Folk_Village.jpg",
+    "themeTags": [
+      "착한가격업소",
+      "무료관광"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "한국민속촌 외곽 산책로",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 구역 · 전통 한옥 마을 외관 감상 · 사진 촬영 스팟",
+        "lat": 37.2586,
+        "lng": 127.1171
+      },
+      {
+        "step": 2,
+        "name": "용인 착한가격 떡갈비집",
+        "category": "food",
+        "cost": 12000,
+        "tip": "행정안전부 지정 착한가격업소 · 1인 떡갈비 정식 12,000원 · 혼밥 가능",
+        "lat": 37.254,
+        "lng": 127.115
+      },
+      {
+        "step": 3,
+        "name": "처인성 역사공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 용인 남사읍 역사 공원 · 가벼운 산책 30분",
+        "lat": 37.1685,
+        "lng": 127.1652
+      },
+      {
+        "step": 4,
+        "name": "보정동 카페거리",
+        "category": "cafe",
+        "cost": 5500,
+        "tip": "아메리카노+쿠키 5,500원 · 로컬 거리 분위기 · 한적한 분위기",
+        "lat": 37.3212,
+        "lng": 127.1112
+      },
+      {
+        "step": 5,
+        "name": "에버랜드 근처 손두부 맛집",
+        "category": "food",
+        "cost": 7500,
+        "tip": "행정안전부 지정 착한가격업소 · 손두부 정식 7,500원",
+        "lat": 37.294167,
+        "lng": 127.202222
+      },
+      {
+        "step": 6,
+        "name": "용인 자연휴양림",
+        "category": "spot",
+        "cost": 3000,
+        "tip": "입장료 3,000원 · 숲속 덱길 산책 · 피톤치드 힐링",
+        "lat": 37.3385,
+        "lng": 127.2425
+      }
+    ]
+  },
+  {
+    "id": "yangpyeong-dumulmeori",
+    "region": "양평",
+    "title": "양평 두물머리 & 가성비 손두부 코스",
+    "description": "남한강과 북한강이 만나는 두물머리를 중심으로, 양평 대표 손두부 맛집과 무료 둘레길을 즐기는 1만 원대 코스입니다.",
+    "budget": 18000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yangpyeong_Dumulmeori_2019-11-11.jpg/960px-Yangpyeong_Dumulmeori_2019-11-11.jpg",
+    "themeTags": [
+      "무료관광",
+      "혼밥추천"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "양평 두물머리",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 두 강이 만나는 절경 · 일출·일몰 명소",
+        "lat": 37.5323,
+        "lng": 127.3178
+      },
+      {
+        "step": 2,
+        "name": "두물머리 카페거리",
+        "category": "cafe",
+        "cost": 4500,
+        "tip": "강변 뷰 카페 · 아메리카노 4,500원 · 창가 자리 추천",
+        "lat": 37.5311,
+        "lng": 127.3164
+      },
+      {
+        "step": 3,
+        "name": "세미원 연못공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "두물머리 바로 옆 연결 · 연꽃과 운치 있는 정원 · 사진 스팟",
+        "lat": 37.5361,
+        "lng": 127.3135
+      },
+      {
+        "step": 4,
+        "name": "양평 착한가격 손두부집",
+        "category": "food",
+        "cost": 8000,
+        "tip": "행정안전부 지정 착한가격업소 · 손두부 정식 8,000원 · 혼밥 추천",
+        "lat": 37.491667,
+        "lng": 127.487778
+      },
+      {
+        "step": 5,
+        "name": "양평역 근처 분식집",
+        "category": "food",
+        "cost": 5500,
+        "tip": "혼밥 추천 · 떡볶이+순대 5,500원 · 현지인 단골",
+        "lat": 37.492778,
+        "lng": 127.491667
+      }
+    ]
+  },
+  {
+    "id": "paju-heyri-art",
+    "region": "파주",
+    "title": "파주 헤이리마을 & 무료 전망 산책 코스",
+    "description": "헤이리 예술마을의 갤러리 거리와 출판단지를 걸으며, 파주 착한가격 맛집을 즐기는 2만 원대 문화 산책 코스입니다.",
+    "budget": 25000,
+    "duration": "5시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Heyri_Artvalley_01_%2831713169650%29.jpg/960px-Heyri_Artvalley_01_%2831713169650%29.jpg",
+    "themeTags": [
+      "무료관광",
+      "착한가격업소"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "헤이리 예술마을",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 갤러리·공방·카페 거리 · 주말 플리마켓",
+        "lat": 37.789722,
+        "lng": 126.696667
+      },
+      {
+        "step": 2,
+        "name": "프로방스 카페거리",
+        "category": "cafe",
+        "cost": 6000,
+        "tip": "헤이리 인근 동화같은 마을 · 라떼+마들렌 6,000원",
+        "lat": 37.7865,
+        "lng": 126.6892
+      },
+      {
+        "step": 3,
+        "name": "파주 출판단지 (지혜의숲)",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 책과 함께하는 힐링 건축물 거리",
+        "lat": 37.7085,
+        "lng": 126.6862
+      },
+      {
+        "step": 4,
+        "name": "파주 착한가격 순두부집",
+        "category": "food",
+        "cost": 9000,
+        "tip": "행정안전부 지정 착한가격업소 · 순두부 정식 9,000원",
+        "lat": 37.785,
+        "lng": 126.778
+      },
+      {
+        "step": 5,
+        "name": "임진각 평화누리 공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 구역 · 바람의 언덕 · 평화 전망대",
+        "lat": 37.8892,
+        "lng": 126.7421
+      },
+      {
+        "step": 6,
+        "name": "문산 착한가격 칼국수",
+        "category": "food",
+        "cost": 7000,
+        "tip": "행정안전부 지정 착한가격업소 · 칼국수 7,000원 · 혼밥 가능",
+        "lat": 37.859722,
+        "lng": 126.785
+      }
+    ]
+  },
+  {
+    "id": "pocheon-art-valley",
+    "region": "포천",
+    "title": "포천 아트밸리 & 1만 원대 당일치기",
+    "description": "포천 아트밸리의 호수와 절벽 전망을 즐긴 뒤, 착한가격 포천 삼겹살과 산정호수 둘레길로 마무리하는 가성비 코스입니다.",
+    "budget": 16000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Art_Valley_In_Korea_%2865750913%29.jpeg/960px-Art_Valley_In_Korea_%2865750913%29.jpeg",
+    "themeTags": [
+      "착한가격업소",
+      "무료관광"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "포천 아트밸리",
+        "category": "spot",
+        "cost": 3000,
+        "tip": "입장료 3,000원 · 호수와 절벽 조형물 · 천주호 파노라마 뷰",
+        "lat": 37.901667,
+        "lng": 127.215556
+      },
+      {
+        "step": 2,
+        "name": "포천 착한가격 삼겹살집",
+        "category": "food",
+        "cost": 9000,
+        "tip": "행정안전부 지정 착한가격업소 · 1인 삼겹살 9,000원 · 혼밥 가능",
+        "lat": 37.894722,
+        "lng": 127.200556
+      },
+      {
+        "step": 3,
+        "name": "산정호수 둘레길",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 영북면 산정호수 산책 40분 · 명성산 풍경",
+        "lat": 38.0702,
+        "lng": 127.3275
+      },
+      {
+        "step": 4,
+        "name": "산정호수 로컬 카페",
+        "category": "cafe",
+        "cost": 4000,
+        "tip": "아메리카노 4,000원 · 산정호수 드라이브 코스 연계",
+        "lat": 38.069,
+        "lng": 127.325
+      }
+    ]
+  },
+  {
+    "id": "goyang-ilsan-lake",
+    "region": "고양",
+    "title": "고양 일산호수공원 & 밤리단길 산책 코스",
+    "description": "일산호수공원의 여유로운 풍경을 즐기고, 감성 넘치는 밤리단길과 착한가격 칼국수를 맛보는 가성비 코스입니다.",
+    "budget": 16000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Goyang_Lake_Park.jpg/960px-Goyang_Lake_Park.jpg",
+    "themeTags": [
+      "무료관광",
+      "착한가격업소"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "일산호수공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 자전거 타거나 산책하기 좋은 일산의 랜드마크",
+        "lat": 37.6583,
+        "lng": 126.7633
+      },
+      {
+        "step": 2,
+        "name": "일산 착한가격 칼국수",
+        "category": "food",
+        "cost": 7000,
+        "tip": "행정안전부 지정 착한가격업소 · 진한 바지락 칼국수 7,000원",
+        "lat": 37.6621,
+        "lng": 126.7685
+      },
+      {
+        "step": 3,
+        "name": "밤리단길 감성 카페",
+        "category": "cafe",
+        "cost": 5000,
+        "tip": "아메리카노 5,000원 · 골목 구석구석 예쁜 카페 구경",
+        "lat": 37.6692,
+        "lng": 126.782
+      },
+      {
+        "step": 4,
+        "name": "라페스타 거리",
+        "category": "spot",
+        "cost": 0,
+        "tip": "아이쇼핑 및 길거리 구경 · 문화의 거리",
+        "lat": 37.66,
+        "lng": 126.768
+      }
+    ]
+  },
+  {
+    "id": "hwaseong-ocean-view",
+    "region": "화성",
+    "title": "화성 궁평항 & 오션뷰 가성비 코스",
+    "description": "탁 트인 서해 바다와 낙조를 감상하고, 화성의 가성비 좋은 해산물 식당을 즐기는 힐링 드라이브 코스입니다.",
+    "budget": 20000,
+    "duration": "5시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Gungpyeong_Port.jpg/960px-Gungpyeong_Port.jpg",
+    "themeTags": [
+      "무료관광",
+      "가족여행"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "궁평항 낙조길",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 바다 위 데크길 산책 · 일몰 시간에 방문 추천",
+        "lat": 37.1156,
+        "lng": 126.68
+      },
+      {
+        "step": 2,
+        "name": "화성 착한가격 생선구이",
+        "category": "food",
+        "cost": 10000,
+        "tip": "행정안전부 지정 착한가격업소 · 생선구이 백반 10,000원",
+        "lat": 37.1205,
+        "lng": 126.6852
+      },
+      {
+        "step": 3,
+        "name": "제부도 워터워크",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 썰물 때 열리는 바닷길 감상 스팟",
+        "lat": 37.16,
+        "lng": 126.621
+      },
+      {
+        "step": 4,
+        "name": "서해안 베이커리 카페",
+        "category": "cafe",
+        "cost": 6500,
+        "tip": "바다 뷰 커피 6,500원 · 넓은 주차장 구비",
+        "lat": 37.155,
+        "lng": 126.635
+      }
+    ]
+  },
+  {
+    "id": "namyangju-river-drive",
+    "region": "남양주",
+    "title": "남양주 물의정원 & 북한강 자연 코스",
+    "description": "북한강변을 따라 걷는 물의정원과 남양주의 착한가격 한식을 맛보는 쾌적한 나들이 코스입니다.",
+    "budget": 18000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c3/%EB%B3%84%EB%82%B4%EC%9D%80%ED%95%98%EC%88%98%EB%AC%BC%EA%B8%B8%EA%B3%B5%EC%9B%901.jpg",
+    "themeTags": [
+      "무료관광",
+      "착한가격업소"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "물의정원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 넒은 들판과 북한강의 조화 · 사진 찍기 좋은 곳",
+        "lat": 37.5645,
+        "lng": 127.3188
+      },
+      {
+        "step": 2,
+        "name": "다산 생태공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 정약용 유적지 인근 조용한 산책로",
+        "lat": 37.5342,
+        "lng": 127.2785
+      },
+      {
+        "step": 3,
+        "name": "남양주 착한가격 비빔밥",
+        "category": "food",
+        "cost": 8000,
+        "tip": "행정안전부 지정 착한가격업소 · 나물 듬뿍 양푼비빔밥 8,000원",
+        "lat": 37.5501,
+        "lng": 127.295
+      },
+      {
+        "step": 4,
+        "name": "북한강 뷰 카페",
+        "category": "cafe",
+        "cost": 5500,
+        "tip": "아메리카노 5,500원 · 탁 트인 강바람 맞으며 휴식",
+        "lat": 37.561,
+        "lng": 127.315
+      }
+    ]
+  },
+  {
+    "id": "anyang-art-park",
+    "region": "안양",
+    "title": "안양예술공원 & 갓성비 로컬 투어",
+    "description": "숲 속 미술관인 안양예술공원 산책과 안양중앙시장의 저렴하고 푸짐한 분식을 즐기는 로컬 코스입니다.",
+    "budget": 14000,
+    "duration": "4시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Gwanak_Station.jpg/960px-Gwanak_Station.jpg",
+    "themeTags": [
+      "혼밥추천",
+      "무료관광"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "안양예술공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 · 계곡을 따라 설치된 세계적인 조형물 감상",
+        "lat": 37.42,
+        "lng": 126.931
+      },
+      {
+        "step": 2,
+        "name": "예술공원 입구 카페",
+        "category": "cafe",
+        "cost": 4500,
+        "tip": "아메리카노 4,500원 · 숲 속 경치 감상",
+        "lat": 37.4175,
+        "lng": 126.928
+      },
+      {
+        "step": 3,
+        "name": "안양중앙시장",
+        "category": "spot",
+        "cost": 0,
+        "tip": "안양 최대의 전통시장 구경",
+        "lat": 37.398,
+        "lng": 126.92
+      },
+      {
+        "step": 4,
+        "name": "중앙시장 떡볶이 골목",
+        "category": "food",
+        "cost": 5000,
+        "tip": "떡볶이+튀김 세트 5,000원 · 현지인들의 단골 코스",
+        "lat": 37.3975,
+        "lng": 126.9215
+      }
+    ]
+  },
+  {
+    "id": "gwangju-namhansanseong",
+    "region": "광주",
+    "title": "경기 광주 남한산성 & 착한가격 두부 코스",
+    "description": "유네스코 세계유산 남한산성의 장엄한 풍경과 함께, 광주의 착한가격 두부전골을 맛보는 든든한 코스입니다.",
+    "budget": 21000,
+    "duration": "5시간",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Korea-Namhansanseong-10.jpg",
+    "themeTags": [
+      "착한가격업소",
+      "가족여행"
+    ],
+    "places": [
+      {
+        "step": 1,
+        "name": "남한산성 도립공원",
+        "category": "spot",
+        "cost": 0,
+        "tip": "입장료 무료 (행궁 제외) · 경치 좋은 둘레길 산책",
+        "lat": 37.4785,
+        "lng": 127.184
+      },
+      {
+        "step": 2,
+        "name": "광주 착한가격 손두부",
+        "category": "food",
+        "cost": 9000,
+        "tip": "행정안전부 지정 착한가격업소 · 손두부 정식 9,000원",
+        "lat": 37.476,
+        "lng": 127.1855
+      },
+      {
+        "step": 3,
+        "name": "남한산성 한옥 카페",
+        "category": "cafe",
+        "cost": 6000,
+        "tip": "전통차/커피 6,000원 · 고즈넉한 한옥의 정취",
+        "lat": 37.4792,
+        "lng": 127.182
+      },
+      {
+        "step": 4,
+        "name": "경기도자박물관",
+        "category": "spot",
+        "cost": 3000,
+        "tip": "입장료 성인 3,000원 · 광주 왕실 도자기의 역사 관람",
+        "lat": 37.3875,
+        "lng": 127.291
+      }
+    ]
+  }
+]
