@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { REGION_OPTIONS } from "@/types/region";
+import { getRegionIcon, REGION_OPTIONS } from "@/types/region";
 
 export default function RegionGrid() {
   return (
@@ -13,7 +13,7 @@ export default function RegionGrid() {
             className="flex flex-col items-center gap-1.5 rounded-2xl bg-gray-50 px-1 py-2.5 transition-all duration-200 hover:bg-blue-50 hover:ring-2 hover:ring-blue-200 active:scale-95 dark:bg-gray-800 dark:hover:bg-gray-700 dark:hover:ring-blue-500/40"
           >
             <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-white text-xl shadow-sm dark:bg-gray-900">
-              {region.emoji}
+              {getRegionIcon(region.name)}
             </span>
             <span className="text-[11px] font-medium leading-tight text-gray-600 dark:text-gray-300">
               {region.label}

@@ -37,10 +37,10 @@ export interface RegionOption {
 export const regionIcons: Record<RegionName, string> = {
   수원: "🏯",
   평택: "🌸",
-  가평: "🏔️",
+  가평: "⛰️",
   용인: "🎢",
-  양평: "🌊",
-  파주: "🎨",
+  양평: "🏞️",
+  파주: "📖",
   포천: "💎",
   고양: "🐈",
   화성: "🌊",
@@ -49,19 +49,25 @@ export const regionIcons: Record<RegionName, string> = {
   광주: "🏺",
 };
 
+export const DEFAULT_REGION_ICON = "📍";
+
+export function getRegionIcon(name: string): string {
+  return regionIcons[name as RegionName] ?? DEFAULT_REGION_ICON;
+}
+
 export const REGION_OPTIONS: RegionOption[] = [
-  { slug: "suwon", name: "수원", label: "수원", emoji: regionIcons.수원 },
-  { slug: "pyeongtaek", name: "평택", label: "평택", emoji: regionIcons.평택 },
-  { slug: "gapyeong", name: "가평", label: "가평", emoji: regionIcons.가평 },
-  { slug: "yongin", name: "용인", label: "용인", emoji: regionIcons.용인 },
-  { slug: "yangpyeong", name: "양평", label: "양평", emoji: regionIcons.양평 },
-  { slug: "paju", name: "파주", label: "파주", emoji: regionIcons.파주 },
-  { slug: "pocheon", name: "포천", label: "포천", emoji: regionIcons.포천 },
-  { slug: "goyang", name: "고양", label: "고양", emoji: regionIcons.고양 },
-  { slug: "hwaseong", name: "화성", label: "화성", emoji: regionIcons.화성 },
-  { slug: "namyangju", name: "남양주", label: "남양주", emoji: regionIcons.남양주 },
-  { slug: "anyang", name: "안양", label: "안양", emoji: regionIcons.안양 },
-  { slug: "gwangju", name: "광주", label: "광주", emoji: regionIcons.광주 },
+  { slug: "suwon", name: "수원", label: "수원", emoji: getRegionIcon("수원") },
+  { slug: "pyeongtaek", name: "평택", label: "평택", emoji: getRegionIcon("평택") },
+  { slug: "gapyeong", name: "가평", label: "가평", emoji: getRegionIcon("가평") },
+  { slug: "yongin", name: "용인", label: "용인", emoji: getRegionIcon("용인") },
+  { slug: "yangpyeong", name: "양평", label: "양평", emoji: getRegionIcon("양평") },
+  { slug: "paju", name: "파주", label: "파주", emoji: getRegionIcon("파주") },
+  { slug: "pocheon", name: "포천", label: "포천", emoji: getRegionIcon("포천") },
+  { slug: "goyang", name: "고양", label: "고양", emoji: getRegionIcon("고양") },
+  { slug: "hwaseong", name: "화성", label: "화성", emoji: getRegionIcon("화성") },
+  { slug: "namyangju", name: "남양주", label: "남양주", emoji: getRegionIcon("남양주") },
+  { slug: "anyang", name: "안양", label: "안양", emoji: getRegionIcon("안양") },
+  { slug: "gwangju", name: "광주", label: "광주", emoji: getRegionIcon("광주") },
 ];
 
 export function getRegionBySlug(slug: string): RegionOption | undefined {
