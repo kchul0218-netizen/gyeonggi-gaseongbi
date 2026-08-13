@@ -14,7 +14,7 @@ import { clearAllFavorites } from "@/lib/favorites";
 import {
   APP_VERSION,
   isSmartCheckInEnabled,
-  REPORT_STORE_URL,
+  
   setSmartCheckInEnabled,
   SETTINGS_CHANGED_EVENT,
 } from "@/lib/settings";
