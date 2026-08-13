@@ -24,6 +24,6 @@ export function setSmartCheckInEnabled(enabled: boolean) {
   dispatchSettingsChanged();
 }
 
-export const REPORT_STORE_URL = "https://forms.gle/example-gyeonggi-report";
+
 
 export const APP_VERSION = "v1.0.0";
