@@ -99,11 +99,7 @@ export default function SettingsContent() {
 
       <div className="mt-4">
         <SettingsGroup>
-          <SettingsLinkRow
-            icon="📢"
-            label="우리 동네 갓성비 맛집 제보하기"
-            href={REPORT_STORE_URL}
-          />
+         
         </SettingsGroup>
       </div>
 
